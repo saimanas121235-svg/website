@@ -1,0 +1,55 @@
+header{
+    color: red;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    position:sticky;
+}
+body{
+    background-color: rgb(195, 255, 0);
+}
+#fl{
+    display: flex;
+    justify-content: center;
+    margin: 150px;
+}
+footer{
+    background-color: aqua;
+    color: red;
+    display: flex;
+    justify-content: center;
+    position: sticky;
+    margin-top: 500px;
+}
+#f{
+    display: flex;
+    justify-content: center;
+}
+button{
+    background-color: aquamarine;
+}
+#re{
+    opacity: 0;
+    position: relative;
+    left: 0;
+    transition: left 10s linear, opacity 1s;
+}
+#hi{
+    display: grid;
+    grid-template-rows: 2;
+    grid-template-columns: 2;
+    display: none;
+    border: 5px black double;
+}
+video{
+    border: 10px black solid;
+}
+#st{
+    position: sticky;
+}
+#kk{
+    background-color: aquamarine;
+}
+#kkk{
+    background-color: red;
+}
